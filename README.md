@@ -48,7 +48,3 @@ GET /api/leaderboard
 ## Run Project
 See QUICKSTART.md
 
-## Team
-- Vrushabh KB
-- Ullas M
-- Haricharan Reddy
